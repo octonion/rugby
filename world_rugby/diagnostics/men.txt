@@ -1,22 +1,24 @@
-[1] 2022    8
-[1] 6040    8
+[1] 2078    8
+[1] 6320    8
 [1] TRUE
-[1] 6040    5
-start par. =  1 1 1 fn =  167076.4 
+[1] 6320    5
+start par. =  1 1 1 fn =  178688 
 At return
-eval: 237 fn:      165775.12 par: 0.305203  1.13174  1.23714
-(NM) 20: f = 165775 at   0.305203    1.13174    1.23714    3.01326 -0.0460513   0.118261
-(NM) 40: f = 165775 at   0.305203    1.13174    1.23714    3.01326 -0.0460513   0.118261
-(NM) 60: f = 165775 at   0.305203    1.13174    1.23714    3.01326 -0.0460513   0.118261
-(NM) 80: f = 165775 at   0.305183    1.13168     1.2372    3.01021 -0.0459097   0.118419
-(NM) 100: f = 165775 at   0.305222    1.13193    1.23704    3.00785 -0.0457718   0.118566
-(NM) 120: f = 165775 at   0.305195     1.1317    1.23704    3.00863 -0.0458319   0.118502
-(NM) 140: f = 165775 at   0.305199    1.13172    1.23709    3.00852 -0.0458279   0.118507
-(NM) 160: f = 165775 at   0.305205    1.13175    1.23714    3.00841 -0.0458216   0.118515
-(NM) 180: f = 165775 at   0.305202    1.13174    1.23712    3.00844 -0.0458214   0.118514
-(NM) 200: f = 165775 at   0.305203    1.13174    1.23713    3.00842 -0.0458171   0.118519
-(NM) 220: f = 165775 at   0.305202    1.13174    1.23712    3.00845 -0.0458033   0.118534
-(NM) 240: f = 165775 at   0.305202    1.13174    1.23712    3.00842 -0.0458057   0.118531
+eval: 142 fn:      177344.87 par: 0.305150  1.14015  1.24169
+(NM) 20: f = 177345 at    0.30515    1.14015    1.24169    3.01144 -0.0387638   0.122566
+(NM) 40: f = 177345 at    0.30515    1.14015    1.24169    3.01144 -0.0387638   0.122566
+(NM) 60: f = 177345 at    0.30515    1.14015    1.24169    3.01144 -0.0387638   0.122566
+(NM) 80: f = 177345 at   0.305248    1.13946    1.24231    3.00607 -0.0384803   0.122873
+(NM) 100: f = 177345 at    0.30512    1.14008    1.24194    3.00703 -0.0385733   0.122781
+(NM) 120: f = 177345 at   0.305154    1.14021    1.24165    3.00646 -0.0385414    0.12281
+(NM) 140: f = 177345 at   0.305154    1.14015     1.2417    3.00665 -0.0385418   0.122812
+(NM) 160: f = 177345 at   0.305151    1.14016    1.24169    3.00666 -0.0385397   0.122814
+(NM) 180: f = 177345 at   0.305149    1.14018     1.2417    3.00661 -0.0385271   0.122826
+(NM) 200: f = 177345 at   0.305148    1.14019    1.24171     3.0066 -0.0385184   0.122834
+(NM) 220: f = 177345 at   0.305149    1.14018    1.24172    3.00656 -0.0385071   0.122846
+(NM) 240: f = 177345 at   0.30515   1.14016   1.24172   3.00661 -0.038498  0.122855
+(NM) 260: f = 177345 at    0.30515    1.14016    1.24171    3.00662 -0.0385019    0.12285
+(NM) 280: f = 177345 at   0.305151    1.14016     1.2417    3.00663 -0.0385001   0.122852
 Generalized linear mixed model fit by maximum likelihood (Laplace
   Approximation) [glmerMod]
  Family: poisson  ( log )
@@ -24,16 +26,16 @@ Formula: gs ~ field + (1 | offense) + (1 | defense) + (1 | game_id)
    Data: g
 Weights: w
       AIC       BIC    logLik -2*log(L)  df.resid 
-165787.12 165827.36 -82887.56 165775.12      6034 
+177356.87 177397.38 -88672.43 177344.87      6314 
 Random effects:
  Groups  Name        Std.Dev.
  game_id (Intercept) 0.3052  
- defense (Intercept) 1.1317  
- offense (Intercept) 1.2371  
-Number of obs: 6040, groups:  game_id, 1011; defense, 118; offense, 118
+ defense (Intercept) 1.1402  
+ offense (Intercept) 1.2417  
+Number of obs: 6320, groups:  game_id, 1039; defense, 118; offense, 118
 Fixed Effects:
       (Intercept)  fielddefense_home  fieldoffense_home  
-           3.0084            -0.0458             0.1185  
+           3.0066            -0.0385             0.1229  
 Generalized linear mixed model fit by maximum likelihood (Laplace
   Approximation) [glmerMod]
  Family: poisson  ( log )
@@ -42,29 +44,29 @@ Formula: gs ~ field + (1 | offense) + (1 | defense) + (1 | game_id)
 Weights: w
 
       AIC       BIC    logLik -2*log(L)  df.resid 
- 165787.1  165827.4  -82887.6  165775.1      6034 
+ 177356.9  177397.4  -88672.4  177344.9      6314 
 
 Scaled residuals: 
     Min      1Q  Median      3Q     Max 
--11.222  -1.720  -0.022   1.718  31.828 
+-11.221  -1.747  -0.021   1.679  31.817 
 
 Random effects:
  Groups  Name        Variance Std.Dev.
- game_id (Intercept) 0.09315  0.3052  
- defense (Intercept) 1.28084  1.1317  
- offense (Intercept) 1.53048  1.2371  
-Number of obs: 6040, groups:  game_id, 1011; defense, 118; offense, 118
+ game_id (Intercept) 0.09312  0.3052  
+ defense (Intercept) 1.29996  1.1402  
+ offense (Intercept) 1.54182  1.2417  
+Number of obs: 6320, groups:  game_id, 1039; defense, 118; offense, 118
 
 Fixed effects:
                   Estimate Std. Error z value Pr(>|z|)    
-(Intercept)        3.00844    0.15723  19.134  < 2e-16 ***
-fielddefense_home -0.04580    0.03191  -1.435 0.151240    
-fieldoffense_home  0.11853    0.03190   3.716 0.000202 ***
+(Intercept)        3.00663    0.15794  19.037  < 2e-16 ***
+fielddefense_home -0.03850    0.03153  -1.221    0.222    
+fieldoffense_home  0.12285    0.03152   3.898 9.69e-05 ***
 ---
 Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 
 Correlation of Fixed Effects:
             (Intr) flddf_
-filddfns_hm -0.148       
-fildffns_hm -0.148  0.994
+filddfns_hm -0.146       
+fildffns_hm -0.146  0.995
 [1] TRUE
